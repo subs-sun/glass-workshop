@@ -1,0 +1,5 @@
+/* app.wxss - 全局样式 - 渐变背景方案 */
+page {
+  background-color: #0d0604;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}

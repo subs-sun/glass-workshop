@@ -1,0 +1,223 @@
+/* pages/index/index.wxss - 故宫文创风格 */
+
+/* 页面容器 */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  /* 平滑渐变方案：深棕→墨黑 */
+  background: linear-gradient(180deg, #2c1810 0%, #0d0604 100%);
+}
+
+/* ========== 顶部区域样式 ========== */
+.header {
+  width: 100%;
+  padding: 80rpx 0 60rpx;
+  position: relative;
+  /* 使用透明背景，显示container的渐变 */
+  background-color: transparent;
+  overflow: hidden;
+}
+
+/* 顶部装饰线 */
+.header-decoration-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6rpx;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    #d4af37 20%, 
+    #f4e5c3 50%, 
+    #d4af37 80%, 
+    transparent 100%
+  );
+}
+
+.header-decoration-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4rpx;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    #d4af37 30%, 
+    #d4af37 70%, 
+    transparent 100%
+  );
+}
+
+.header-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.title-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.workshop-name {
+  font-size: 56rpx;
+  font-weight: 600;
+  color: #f4e5c3;
+  letter-spacing: 16rpx;
+  text-shadow: 0 4rpx 12rpx rgba(212, 175, 55, 0.4);
+  position: relative;
+}
+
+/* 标题装饰线 */
+.title-line {
+  width: 120rpx;
+  height: 2rpx;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    #d4af37 50%, 
+    transparent 100%
+  );
+}
+
+.slogan {
+  font-size: 28rpx;
+  color: rgba(244, 229, 195, 0.85);
+  letter-spacing: 8rpx;
+  font-weight: 300;
+}
+
+/* ========== 主体画廊区域 ========== */
+.gallery-container {
+  padding: 60rpx 40rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* 水平居中所有子元素 */
+  gap: 48rpx;
+}
+
+/* 作品卡片 */
+.work-card {
+  width: 90%; /* 设置固定宽度百分比，确保居中 */
+  max-width: 670rpx; /* 最大宽度限制，保持美观 */
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12rpx;
+  padding: 24rpx;
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.card-inner {
+  width: 100%;
+  border-radius: 8rpx;
+  overflow: hidden;
+  position: relative;
+  /* 金色边框 */
+  border: 1rpx solid rgba(212, 175, 55, 0.2);
+  box-shadow: 
+    inset 0 0 20rpx rgba(212, 175, 55, 0.05),
+    0 4rpx 16rpx rgba(0, 0, 0, 0.3);
+}
+
+.work-image {
+  width: 100%;
+  height: auto; /* 自动高度，根据图片原始比例计算 */
+  display: block;
+  /* 占位图背景色：淡金色渐变 */
+  background: linear-gradient(135deg, #3d2817 0%, #2a1810 100%);
+}
+
+/* ========== 底部区域 ========== */
+.footer {
+  width: 100%;
+  padding: 80rpx 60rpx 100rpx;
+  background: linear-gradient(180deg, #1a0f0a 0%, #0d0604 100%);
+  position: relative;
+  display: flex; /* 使用flex布局 */
+  flex-direction: column; /* 垂直排列 */
+  align-items: center; /* 所有子元素水平居中 */
+  box-sizing: border-box; /* 确保padding不影响宽度计算 */
+}
+
+/* 分割线装饰 */
+.footer-divider {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24rpx;
+  margin-bottom: 60rpx;
+}
+
+.divider-line {
+  flex: 1;
+  height: 1rpx;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(212, 175, 55, 0.4) 50%, 
+    transparent 100%
+  );
+}
+
+.divider-text {
+  font-size: 32rpx;
+  color: #d4af37;
+  letter-spacing: 8rpx;
+  padding-left: 8rpx; /* 补偿 letter-spacing 造成的偏移 */
+  font-weight: 500;
+}
+
+/* 联系信息区域 */
+.footer-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* 水平居中所有联系信息项 */
+  gap: 32rpx;
+}
+
+.contact-item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* 联系项内部也居中 */
+  gap: 12rpx;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid rgba(212, 175, 55, 0.1);
+}
+
+.contact-item:last-child {
+  border-bottom: none;
+}
+
+.contact-label {
+  font-size: 24rpx;
+  color: rgba(244, 229, 195, 0.6);
+  letter-spacing: 4rpx;
+  padding-left: 4rpx; /* 补偿 letter-spacing 造成的偏移 */
+  text-align: center; /* 文本居中 */
+}
+
+.contact-value {
+  font-size: 30rpx;
+  color: #f4e5c3;
+  letter-spacing: 2rpx;
+  padding-left: 2rpx; /* 补偿 letter-spacing 造成的偏移 */
+  line-height: 1.6;
+  text-align: center; /* 文本居中 */
+}
+
+/* 底部印章样式 */
+.footer-seal {
+  margin-top: 60rpx;
+  font-size: 28rpx;
+  color: rgba(212, 175, 55, 0.5);
+  letter-spacing: 12rpx;
+  padding: 20rpx 20rpx 20rpx 32rpx; /* 右:20 左:32 补偿letter-spacing */
+  border: 2rpx solid rgba(212, 175, 55, 0.3);
+  border-radius: 8rpx;
+  text-align: center;
+}

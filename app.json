@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#2c1810",
+    "navigationBarTitleText": "道森琉璃工坊",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#0d0604"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
